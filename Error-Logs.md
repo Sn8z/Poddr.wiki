@@ -6,6 +6,6 @@ The main purpose of this is to help with finding the source to errors.
 ***
 
 The location for the logs are:  
-**Linux:** `~/.config/Poddr/log.log`  
-**OS X:** `~/Library/Logs/Poddr/log.log`  
-**Windows:** `%USERPROFILE%\AppData\Roaming\Poddr\log.log`  
+**Linux:** `~/.config/poddr/log.log`  
+**OS X:** `~/Library/Logs/poddr/log.log`  
+**Windows:** `%USERPROFILE%\AppData\Roaming\poddr\log.log`  
